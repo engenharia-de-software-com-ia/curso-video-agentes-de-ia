@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="190" viewBox="0 0 920 190" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0ea5e9"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="190" rx="16" fill="#0b1220"/>
+  <text x="460" y="34" text-anchor="middle" fill="#e2e8f0" font-size="17" font-weight="700">Avatar falando + desenho explicando, edição automatizada</text>
+  <line x1="70" y1="105" x2="850" y2="105" stroke="url(#g)" stroke-width="3" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" from="64" to="0" dur="2s" repeatCount="indefinite"/>
+  </line>
+  <g font-size="13" font-weight="600" text-anchor="middle">
+    <g><circle cx="90" cy="105" r="26" fill="#0ea5e9"><animate attributeName="r" values="24;28;24" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle><text x="90" y="110" fill="#fff">1</text><text x="90" y="155" fill="#cbd5e1">Conteúdo</text><text x="90" y="172" fill="#64748b" font-size="11">resumo + roteiro</text></g>
+    <g><circle cx="250" cy="105" r="26" fill="#6366f1"><animate attributeName="r" values="24;28;24" dur="2.4s" begin=".4s" repeatCount="indefinite"/></circle><text x="250" y="110" fill="#fff">2</text><text x="250" y="155" fill="#cbd5e1">Voz</text><text x="250" y="172" fill="#64748b" font-size="11">ElevenLabs</text></g>
+    <g><circle cx="410" cy="105" r="26" fill="#8b5cf6"><animate attributeName="r" values="24;28;24" dur="2.4s" begin=".8s" repeatCount="indefinite"/></circle><text x="410" y="110" fill="#fff">3</text><text x="410" y="155" fill="#cbd5e1">Avatar</text><text x="410" y="172" fill="#64748b" font-size="11">HeyGen</text></g>
+    <g><circle cx="570" cy="105" r="26" fill="#ec4899"><animate attributeName="r" values="24;28;24" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle><text x="570" y="110" fill="#fff">4</text><text x="570" y="155" fill="#cbd5e1">Motion</text><text x="570" y="172" fill="#64748b" font-size="11">Claude Code + Remotion</text></g>
+    <g><circle cx="730" cy="105" r="26" fill="#f59e0b"><animate attributeName="r" values="24;28;24" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle><text x="730" y="110" fill="#fff">5</text><text x="730" y="155" fill="#cbd5e1">Revisão</text><text x="730" y="172" fill="#64748b" font-size="11">aprovação do Luan</text></g>
+    <g><circle cx="850" cy="105" r="20" fill="#22c55e"><animate attributeName="opacity" values="1;.5;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="850" y="110" fill="#fff">▶</text></g>
+  </g>
+</svg>
