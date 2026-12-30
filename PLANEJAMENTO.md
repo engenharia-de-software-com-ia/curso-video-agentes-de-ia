@@ -1,41 +1,29 @@
-# Planejamento do curso — Edição de vídeo profissional com agentes de IA
+# Mapa do curso — Produção de conteúdo profissional com IA
 
-## Duplo propósito (decisão de Luan, 2026-12-30)
-1. **Usar**: produzir os vídeos de autoridade de Luan a partir dos resumos dos cursos do segundo cérebro, com edição automatizada.
-2. **Ensinar depois**: o próprio processo vira um curso que Luan pode mostrar/vender, mostrando a construção real, não teoria.
+Atualizado em 30/12/2026. O repositório deixou de ser diário de testes: planejamento e testes viram material de apoio; o produto é o curso.
 
-Por isso cada aula registra: o que foi feito, o prompt usado, o custo, o erro que apareceu e como foi resolvido. Build in public desde o início.
+## Escopo (decisão de Luan, 30/12/2026)
+Tudo que envolver produção de conteúdo profissional com IA:
+1. **Vídeos de autoridade com agentes** — equipe OpenBot, roteiro-spec, voz clonada (ElevenLabs venceu o A/B contra Chatterbox local; voz de 45 s custou 0,07 centavos de dólar em teste), motion no Remotion; HeyGen é o item caro (~US$ 0,97/min no motor barato).
+2. **Publicidade/propaganda** — critério de saída: aluno capaz de fazer propaganda para uma grande marca.
+3. **Filme/curta-metragem de ~5 min** — personagem consistente, continuidade, cenas e roteiro ponta a ponta.
 
-## Público do curso futuro
-Profissional técnico/criador que já usa agente de código (Claude Code ou similar) e quer vídeo profissional sem virar editor. Pré-requisito: saber conversar com agente e aprovar spec.
+## Estrutura
+- `modulos/00-fundamentos/` aulas 1–2 · `01-videos-de-autoridade/` 3–8 · `02-publicidade/` 9–14 · `03-curta-metragem/` 15–21 · `04-operacao-e-negocio/` 22–24
+- `apoio/` prompts, fluxo, etapas e canal de produção
+- `templates/` briefing, bible, shot list, checklist
+- `referencias/ferramentas-e-custos.md` pesquisa dez/2026 com fontes e datas
 
-## Estrutura em módulos
+## Formato aprovado (Luan, 30/12/2026)
+5 módulos, 24 aulas, como na grade do README. Ajuste na aprovação: o case pessoal do instrutor entra como **exemplo dentro do Módulo 1** ([exemplo real: vídeo de autoridade de 45 s](modulos/01-videos-de-autoridade/exemplo-real-video-autoridade-45s.md)) — serve também ao portfólio dele; **não é demonstração do curso nem caso final**, a demonstração continua sendo o curta Vidas Secas, e cada aluno produz o próprio case.
 
-### Módulo 0 — Visão e arquitetura
-- Aula 1: visão geral, as cinco peças, custos sem ilusão ✅
-- Aula 2: a equipe de agentes no OpenBot (gerente, roteirista, motion, revisor) e os portões de aprovação
-
-### Módulo 1 — Conteúdo e roteiro (o agente roteirista)
-- Aula 3: do segundo cérebro ao resumo publicável (destilar sem inventar número)
-- Aula 4: roteiro-spec cena a cena: gancho em 3s, fala curta, visual sincronizado
-- Aula 5: criar e calibrar o agente roteirista eficiente (prompt, exemplos bons/ruins, critério de aceite)
-
-### Módulo 2 — Voz e avatar
-- Aula 6: clone de voz no ElevenLabs, um áudio por cena, aprovação antes do avatar
-- Aula 7: avatar no HeyGen a partir do áudio, teste de trecho curto, disclosure de IA
-
-### Módulo 3 — Motion e montagem (Claude Code + Remotion)
-- Aula 8: Remotion na prática: projeto, skill oficial, primeiro render local
-- Aula 9: sincronia com Whisper: legendas karaokê e cortes no tempo da fala
-- Aula 10: motion que explica: diagramas se desenhando, números contando, safe zones 9:16/16:9
-
-### Módulo 4 — Produção e operação
-- Aula 11: primeiro vídeo de ponta a ponta (30–45s, um case), medindo tempo e custo
-- Aula 12: cadência, reaproveitamento 9:16/16:9, registro do que funcionou
-- Aula 13: transformar o processo em curso: empacotar prompts, specs e bastidores
+## Método (decisão de Luan, 30/12/2026)
+A demonstração do curso é um curta-metragem adaptando só o capítulo "Mudança", o início de "Vidas Secas", de Graciliano Ramos — a família andando pelo sertão seco, com sede, quase morrendo; decisão de Luan em 30/12/2026, não o livro inteiro (domínio público no Brasil desde 01/01/2024; ressalva EUA até ~2034) — ver `modulos/03-curta-metragem/demonstracao-vidas-secas.md`; cada aluno desenvolve a própria ideia e sai com o próprio produto. Ferramentas: mais de um caminho, os melhores caminhos em vez de um único (Aula 2C) — custo baixo e resultado excelente, efeito uau. Rotas A econômico inteligente, B equilíbrio recomendado, C premium/uau máximo, sobre a base híbrida da Aula 2B (generativo no centro, Blender para precisão/asset, Unreal só para mundo real-time, Three.js/R3F + Remotion para 3D programático).
 
 ## Formato de cada aula
-Objetivo em uma frase · conceito · passo a passo executado de verdade · prompt/spec usado · custo e tempo · erro comum · exercício (produzir um artefato) · critério de pronto.
+Objetivo · conceito · passo a passo · exercício (produzir um artefato) · critério de pronto. Custo e erro real registrados quando existirem.
 
-## Marco de sucesso
-Primeiro vídeo publicado com aprovação de Luan, custo por vídeo conhecido, e o repositório servindo ao mesmo tempo de manual interno e de esqueleto do curso futuro.
+## Estado
+- Formato (5 módulos, 24 aulas) aprovado por Luan em 30/12/2026. Aulas 1–2C escritas; case pessoal reincorporado como exemplo do Módulo 1 (portfólio do instrutor) — a demonstração do curso é o curta.
+- Aulas 3–24 estruturadas com conteúdo-base a partir da pesquisa de 30/12/2026; cada uma ganha profundidade quando for executada de verdade (build in public, sem inventar resultado).
+- Nada sobe para o GitHub sem aprovação de Luan.
